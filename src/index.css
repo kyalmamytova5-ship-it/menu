@@ -11,3 +11,15 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+button{
+  border-radius: 5px;
+  background-color: rgb(80, 134, 80);
+  color: brown;
+  width: 150px;
+  height: 50px;
+}
+.main{
+  display: grid;
+  grid-template-columns:repeat(3,1fr) ;
+  gap: 10px;
+}
